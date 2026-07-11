@@ -5,7 +5,7 @@ Guida directory:
 .
 ├── README.md
 ├── Esami
-├── Esercizi
+└── Esercizi
 ```
 
 ---
